@@ -30,7 +30,7 @@ Measured on an Apple M5 Max (18 cores, 36 GB RAM) using 4 CPU threads, Python 3.
 | Benchmark (`08_benchmark.json`) | Six model families, defaults vs. equal tuning budget | California RMSE, tuned: XGBoost 0.4469, LightGBM 0.4448, CatBoost 0.4462, HistGB 0.4466, random forest 0.4839, linear 0.6977 |
 | Benchmark (`08_benchmark.json`) | Adult, test log loss | Defaults: CatBoost 0.2723, LightGBM 0.2739, XGBoost 0.2745; tuned: XGBoost 0.2732, CatBoost 0.2730 |
 | Imbalance (`09_imbalance.json`) | Credit-card fraud, 75 frauds in 56,962 future test rows | Average precision: plain 0.7877, weighted 0.7905, `max_delta_step` 0.7976; weighted minus plain 95% CI [-0.0240, 0.0160] |
-| Importance (`10_importance.json`) | A column of pure noise added to Adult | Split count (`weight`) 1,200, second highest of 15 columns; permutation importance 0.0008 |
+| Importance (`10_importance.json`) | A column of pure noise added to Adult | Split count (`weight`) 1,200, third highest of 15 columns; permutation importance 0.0008 |
 
 ## Measured Result Snapshots
 
