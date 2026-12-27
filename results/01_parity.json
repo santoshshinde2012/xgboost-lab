@@ -1,0 +1,37 @@
+[
+  {
+    "case": "Squared error",
+    "trees": 30,
+    "test_rows": 4000,
+    "max_abs_gap": 1.64960994730734e-06,
+    "mean_abs_gap": 1.9351061642253198e-07
+  },
+  {
+    "case": "Squared error, gamma=5, lambda=3",
+    "trees": 30,
+    "test_rows": 4000,
+    "max_abs_gap": 1.7661546820590956e-06,
+    "mean_abs_gap": 2.62969778342656e-07
+  },
+  {
+    "case": "Squared error, 20% of cells missing",
+    "trees": 30,
+    "test_rows": 4000,
+    "max_abs_gap": 1.6499767969690993e-06,
+    "mean_abs_gap": 2.0645620558147614e-07
+  },
+  {
+    "case": "Log loss",
+    "trees": 30,
+    "test_rows": 4000,
+    "max_abs_gap": 1.4577706171081672e-06,
+    "mean_abs_gap": 2.1838870722182896e-07
+  },
+  {
+    "case": "Log loss, 20% missing, gamma=1",
+    "trees": 30,
+    "test_rows": 4000,
+    "max_abs_gap": 1.8829748880122565e-06,
+    "mean_abs_gap": 1.5942029736687676e-07
+  }
+]

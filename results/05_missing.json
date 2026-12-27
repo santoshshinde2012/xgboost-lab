@@ -1,0 +1,1087 @@
+{
+  "runs": [
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 0,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.2981104651162791,
+      "score": 0.46957093513840353
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 0,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.2981104651162791,
+      "score": 0.4669031796255813
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 0,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.2981104651162791,
+      "score": 0.4671246323659347
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 0,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.2997577519379845,
+      "score": 0.46682972173963233
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 0,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.2997577519379845,
+      "score": 0.46758910112875
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 0,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.2997577519379845,
+      "score": 0.4682988379825102
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 1,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.2996124031007752,
+      "score": 0.48674016755375604
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 1,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.2996124031007752,
+      "score": 0.4849546409809635
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 1,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.2996124031007752,
+      "score": 0.4860488671991533
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 1,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.2991279069767442,
+      "score": 0.48168574088629096
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 1,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.2991279069767442,
+      "score": 0.4763806731007125
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 1,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.2991279069767442,
+      "score": 0.4755628450963702
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 2,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.29806201550387595,
+      "score": 0.4604003168312958
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 2,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.29806201550387595,
+      "score": 0.45882867647771497
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 2,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.29806201550387595,
+      "score": 0.46195980434275846
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 2,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.29820736434108525,
+      "score": 0.4705516682316875
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 2,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.29820736434108525,
+      "score": 0.46989604406479635
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 2,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.29820736434108525,
+      "score": 0.4677578439681772
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 3,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.29723837209302323,
+      "score": 0.46873159372431633
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 3,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.29723837209302323,
+      "score": 0.4649767004348999
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 3,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.29723837209302323,
+      "score": 0.46670508978679565
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 3,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.30436046511627907,
+      "score": 0.46431771334479915
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 3,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.30436046511627907,
+      "score": 0.46927918127878787
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 3,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.30436046511627907,
+      "score": 0.4658563308066192
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 4,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.300484496124031,
+      "score": 0.4704811554194577
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 4,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.300484496124031,
+      "score": 0.47118561894316724
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 4,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.300484496124031,
+      "score": 0.46726546450332973
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 4,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.29660852713178293,
+      "score": 0.46971614136110124
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 4,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.29660852713178293,
+      "score": 0.4687996837988396
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 4,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.29660852713178293,
+      "score": 0.4723202480535256
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 5,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.30053294573643413,
+      "score": 0.4649989886683059
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 5,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.30053294573643413,
+      "score": 0.45896022002596715
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 5,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.30053294573643413,
+      "score": 0.4609349137573102
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 5,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.29869186046511625,
+      "score": 0.45779213778680244
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 5,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.29869186046511625,
+      "score": 0.4558892940584573
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 5,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.29869186046511625,
+      "score": 0.456480672737397
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 6,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.30150193798449615,
+      "score": 0.4749829113546602
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 6,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.30150193798449615,
+      "score": 0.4761722248630005
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 6,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.30150193798449615,
+      "score": 0.47861890651383654
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 6,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.29520348837209304,
+      "score": 0.4777624001942309
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 6,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.29520348837209304,
+      "score": 0.4772382541587888
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 6,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.29520348837209304,
+      "score": 0.478946849601811
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 7,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.29471899224806203,
+      "score": 0.4749404004000014
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 7,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.29471899224806203,
+      "score": 0.4722386241227278
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 7,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.29471899224806203,
+      "score": 0.4729729214230071
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 7,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.3020833333333333,
+      "score": 0.48286124541985653
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 7,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.3020833333333333,
+      "score": 0.480556681580532
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 7,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.3020833333333333,
+      "score": 0.48341622368044196
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 8,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.30489341085271315,
+      "score": 0.4839390053778016
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 8,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.30489341085271315,
+      "score": 0.4811634530855446
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 8,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.30489341085271315,
+      "score": 0.48027788418467804
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 8,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.3012112403100775,
+      "score": 0.48006575826883335
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 8,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.3012112403100775,
+      "score": 0.4789064018411069
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 8,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.3012112403100775,
+      "score": 0.4784688342826031
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 9,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.3015988372093023,
+      "score": 0.4787581004610337
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 9,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.3015988372093023,
+      "score": 0.4829745042471072
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 9,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.3015988372093023,
+      "score": 0.47762686267480586
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 9,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.30179263565891473,
+      "score": 0.49562908548544926
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 9,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.30179263565891473,
+      "score": 0.49314631061896946
+    },
+    {
+      "data": "california",
+      "column": "income",
+      "seed": 9,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.30179263565891473,
+      "score": 0.4949929196159603
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 0,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.3001085198304634,
+      "score": 0.2742111384868622
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 0,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.3001085198304634,
+      "score": 0.27466216683387756
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 0,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.3001085198304634,
+      "score": 0.27414557337760925
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 0,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.3017875058866889,
+      "score": 0.2726580500602722
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 0,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.3017875058866889,
+      "score": 0.27382326126098633
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 0,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.3017875058866889,
+      "score": 0.2732163071632385
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 1,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.2991871250435103,
+      "score": 0.2873814105987549
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 1,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.2991871250435103,
+      "score": 0.2878001928329468
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 1,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.2991871250435103,
+      "score": 0.28746843338012695
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 1,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.29754908986670486,
+      "score": 0.2876001000404358
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 1,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.29754908986670486,
+      "score": 0.2873668670654297
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 1,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.29754908986670486,
+      "score": 0.2878316044807434
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 2,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.29922807592293044,
+      "score": 0.27845102548599243
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 2,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.29922807592293044,
+      "score": 0.27814534306526184
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 2,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.29922807592293044,
+      "score": 0.27923139929771423
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 2,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.29967853559655194,
+      "score": 0.2765222191810608
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 2,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.29967853559655194,
+      "score": 0.2779516875743866
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 2,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.29967853559655194,
+      "score": 0.27706775069236755
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 3,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.30330268842523395,
+      "score": 0.27285242080688477
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 3,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.30330268842523395,
+      "score": 0.27280011773109436
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 3,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.30330268842523395,
+      "score": 0.272386372089386
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 3,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.29756956530641493,
+      "score": 0.2699818015098572
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 3,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.29756956530641493,
+      "score": 0.27029046416282654
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 3,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.29756956530641493,
+      "score": 0.27016013860702515
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 4,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.29865476361104853,
+      "score": 0.2759058177471161
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 4,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.29865476361104853,
+      "score": 0.2761251926422119
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 4,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.29865476361104853,
+      "score": 0.27622103691101074
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 4,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.30107086549683654,
+      "score": 0.2736315131187439
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 4,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.30107086549683654,
+      "score": 0.274090051651001
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 4,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.30107086549683654,
+      "score": 0.2741848826408386
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 5,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.29771289338438545,
+      "score": 0.2814804017543793
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 5,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.29771289338438545,
+      "score": 0.28154873847961426
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 5,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.29771289338438545,
+      "score": 0.28107398748397827
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 5,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.2983681074551076,
+      "score": 0.2802339792251587
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 5,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.2983681074551076,
+      "score": 0.28038275241851807
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 5,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.2983681074551076,
+      "score": 0.2800639271736145
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 6,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.29650484244149145,
+      "score": 0.2719525992870331
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 6,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.29650484244149145,
+      "score": 0.27175021171569824
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 6,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.29650484244149145,
+      "score": 0.2720063030719757
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 6,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.30422408321218697,
+      "score": 0.2709597647190094
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 6,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.30422408321218697,
+      "score": 0.27186402678489685
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 6,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.30422408321218697,
+      "score": 0.27214545011520386
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 7,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.3026474743545118,
+      "score": 0.2737639844417572
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 7,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.3026474743545118,
+      "score": 0.27280983328819275
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 7,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.3026474743545118,
+      "score": 0.2728832960128784
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 7,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.29691435123569276,
+      "score": 0.2726823389530182
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 7,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.29691435123569276,
+      "score": 0.2732085585594177
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 7,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.29691435123569276,
+      "score": 0.27263420820236206
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 8,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.29980138823481234,
+      "score": 0.26959994435310364
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 8,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.29980138823481234,
+      "score": 0.2691308557987213
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 8,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.29980138823481234,
+      "score": 0.2689291834831238
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 8,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.2976719425049653,
+      "score": 0.2680613398551941
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 8,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.2976719425049653,
+      "score": 0.27001330256462097
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 8,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.2976719425049653,
+      "score": 0.2674735486507416
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 9,
+      "kind": "random",
+      "method": "native",
+      "missing_share": 0.30037470054669424,
+      "score": 0.28456664085388184
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 9,
+      "kind": "random",
+      "method": "median",
+      "missing_share": 0.30037470054669424,
+      "score": 0.2839951813220978
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 9,
+      "kind": "random",
+      "method": "median_flag",
+      "missing_share": 0.30037470054669424,
+      "score": 0.28395313024520874
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 9,
+      "kind": "informative",
+      "method": "native",
+      "missing_share": 0.3037531480988554,
+      "score": 0.28274184465408325
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 9,
+      "kind": "informative",
+      "method": "median",
+      "missing_share": 0.3037531480988554,
+      "score": 0.28352248668670654
+    },
+    {
+      "data": "adult",
+      "column": "age",
+      "seed": 9,
+      "kind": "informative",
+      "method": "median_flag",
+      "missing_share": 0.3037531480988554,
+      "score": 0.2836266756057739
+    }
+  ],
+  "never_missing_in_training": {
+    "share_of_splits_defaulting_left": 0.0
+  }
+}

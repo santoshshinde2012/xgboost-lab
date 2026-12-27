@@ -1,0 +1,48 @@
+[project]
+name = "xgboost-from-first-principles"
+version = "1.0.0"
+description = "Local proof of concept and benchmarks for XGBoost"
+requires-python = ">=3.12"
+dependencies = [
+    "xgboost==3.5.0",
+    "scikit-learn==1.10.0",
+    "lightgbm==4.7.0",
+    "catboost==1.2.10",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "matplotlib==3.11.2",
+    "threadpoolctl>=3.5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy", "pandas-stubs"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["poc*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]  # Greek letters and minus signs in chart labels
+
+[tool.mypy]
+python_version = "3.12"
+files = ["poc", "examples"]
+disallow_untyped_defs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+module = ["catboost.*", "lightgbm.*", "sklearn.*", "threadpoolctl.*", "xgboost.*"]
+ignore_missing_imports = true
+follow_imports = "skip"

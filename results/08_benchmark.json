@@ -1,0 +1,792 @@
+{
+  "california": {
+    "metric": "RMSE",
+    "runs": [
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.6966988105598416
+      },
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.6974283023271841
+      },
+      {
+        "seed": 0,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.4877541474146881
+      },
+      {
+        "seed": 0,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.48593482933656595
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.47105823275412473
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.43912152813289024
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.46838206721087866
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.4371295949607792
+      },
+      {
+        "seed": 0,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.44764134423146623
+      },
+      {
+        "seed": 0,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.4427073237573719
+      },
+      {
+        "seed": 0,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.4716809201711736
+      },
+      {
+        "seed": 0,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.44016476133089577
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.6981971992991607
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.6982103887399753
+      },
+      {
+        "seed": 1,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.4858625229026424
+      },
+      {
+        "seed": 1,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.48061631455899717
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.4760766914499086
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.44957392376317634
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.4752214355219858
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.44737549763561657
+      },
+      {
+        "seed": 1,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.4512890748559113
+      },
+      {
+        "seed": 1,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.44554374275100617
+      },
+      {
+        "seed": 1,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.47591270736466457
+      },
+      {
+        "seed": 1,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.45118635651933503
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.7033687592875788
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.7036906404344695
+      },
+      {
+        "seed": 2,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.4906136647384235
+      },
+      {
+        "seed": 2,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.4914392537834337
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.4839585421289833
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.4557470390811645
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.483661636820665
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.4578283650992977
+      },
+      {
+        "seed": 2,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.46167862826818484
+      },
+      {
+        "seed": 2,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.4605710544975234
+      },
+      {
+        "seed": 2,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.4870353904268974
+      },
+      {
+        "seed": 2,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.45863129557645516
+      },
+      {
+        "seed": 3,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.6857817375231783
+      },
+      {
+        "seed": 3,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.6857822807410302
+      },
+      {
+        "seed": 3,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.48006369526261794
+      },
+      {
+        "seed": 3,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.4800027417496443
+      },
+      {
+        "seed": 3,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.4674391697000591
+      },
+      {
+        "seed": 3,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.451248542249655
+      },
+      {
+        "seed": 3,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.46927151087956614
+      },
+      {
+        "seed": 3,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.44441408719908604
+      },
+      {
+        "seed": 3,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.44838427616584753
+      },
+      {
+        "seed": 3,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.4449798585535315
+      },
+      {
+        "seed": 3,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.4741989142506932
+      },
+      {
+        "seed": 3,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.4424319739056961
+      },
+      {
+        "seed": 4,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.7032439025373184
+      },
+      {
+        "seed": 4,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.7032583745979198
+      },
+      {
+        "seed": 4,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.48682609897343815
+      },
+      {
+        "seed": 4,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.48157602812665173
+      },
+      {
+        "seed": 4,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.46257009554985795
+      },
+      {
+        "seed": 4,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.43884199245844974
+      },
+      {
+        "seed": 4,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.4719656562691456
+      },
+      {
+        "seed": 4,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.43739221579082915
+      },
+      {
+        "seed": 4,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.44965232379552095
+      },
+      {
+        "seed": 4,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.436964224643144
+      },
+      {
+        "seed": 4,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.4731138192155886
+      },
+      {
+        "seed": 4,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.4404303279077045
+      }
+    ]
+  },
+  "adult": {
+    "metric": "log loss",
+    "runs": [
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.31821341178955315,
+        "auc": 0.9071417100079251
+      },
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.3181825449348076,
+        "auc": 0.9071640521984975
+      },
+      {
+        "seed": 0,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.32325636657929363,
+        "auc": 0.9094015534847569
+      },
+      {
+        "seed": 0,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.29761224063549924,
+        "auc": 0.9160895270002782
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.2743741273880005,
+        "auc": 0.9294677197669708
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.2735731303691864,
+        "auc": 0.9300169172994027
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.27356818755535045,
+        "auc": 0.9303213008544678
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.2748265601689421,
+        "auc": 0.9294722976127198
+      },
+      {
+        "seed": 0,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.27230183859568907,
+        "auc": 0.930877465925712
+      },
+      {
+        "seed": 0,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.2738745420890597,
+        "auc": 0.9301651358523232
+      },
+      {
+        "seed": 0,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.27470348662950517,
+        "auc": 0.9295082581746074
+      },
+      {
+        "seed": 0,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.2750791393904081,
+        "auc": 0.9292770049855907
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.31171613169383555,
+        "auc": 0.909938687385939
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.31187047285013175,
+        "auc": 0.910013948321707
+      },
+      {
+        "seed": 1,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.31808801394565545,
+        "auc": 0.9119959827820023
+      },
+      {
+        "seed": 1,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.29013723848873324,
+        "auc": 0.9226595130197099
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.2704465687274933,
+        "auc": 0.9316572832345411
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.27039963006973267,
+        "auc": 0.9318930278948584
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.2708318038497663,
+        "auc": 0.9314869240314272
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.2699767571375479,
+        "auc": 0.932082187936173
+      },
+      {
+        "seed": 1,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.2671883137425369,
+        "auc": 0.9337129375160909
+      },
+      {
+        "seed": 1,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.2681404247219211,
+        "auc": 0.9333328611530172
+      },
+      {
+        "seed": 1,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.27148752718896374,
+        "auc": 0.9312869671841014
+      },
+      {
+        "seed": 1,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.2696431644301335,
+        "auc": 0.9322083522133482
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.31189113747577885,
+        "auc": 0.9114018993280472
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.3120476997877455,
+        "auc": 0.9112815509303767
+      },
+      {
+        "seed": 2,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.307354766779705,
+        "auc": 0.9173019651281016
+      },
+      {
+        "seed": 2,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.28874697791241366,
+        "auc": 0.9233896938123707
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.26718905568122864,
+        "auc": 0.9339453135729325
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.26572316884994507,
+        "auc": 0.9350571254687325
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.267042403265905,
+        "auc": 0.9343426936171068
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.26779201964693317,
+        "auc": 0.9339719744859094
+      },
+      {
+        "seed": 2,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.26743859993087216,
+        "auc": 0.9343378278565312
+      },
+      {
+        "seed": 2,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.2670304671159715,
+        "auc": 0.9347036524356702
+      },
+      {
+        "seed": 2,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.2692386743761154,
+        "auc": 0.9331029035807219
+      },
+      {
+        "seed": 2,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.2682448676236445,
+        "auc": 0.9337828432360775
+      },
+      {
+        "seed": 3,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.322912216583035,
+        "auc": 0.9030928789622767
+      },
+      {
+        "seed": 3,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.322651965578904,
+        "auc": 0.9032307325814263
+      },
+      {
+        "seed": 3,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.3209696264353063,
+        "auc": 0.9101953346626936
+      },
+      {
+        "seed": 3,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.29715349729496787,
+        "auc": 0.9168146404919842
+      },
+      {
+        "seed": 3,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.275880366563797,
+        "auc": 0.9285000956165139
+      },
+      {
+        "seed": 3,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.275570809841156,
+        "auc": 0.9287624723983255
+      },
+      {
+        "seed": 3,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.2759346749771904,
+        "auc": 0.9284249498466768
+      },
+      {
+        "seed": 3,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.27470328666931815,
+        "auc": 0.9291069912802693
+      },
+      {
+        "seed": 3,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.2739822956160918,
+        "auc": 0.9296412748246642
+      },
+      {
+        "seed": 3,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.27461699746963236,
+        "auc": 0.9291984330293126
+      },
+      {
+        "seed": 3,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.2763681742233336,
+        "auc": 0.9283153982550172
+      },
+      {
+        "seed": 3,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.2746283930287316,
+        "auc": 0.9292233664533275
+      },
+      {
+        "seed": 4,
+        "model": "Linear model",
+        "setup": "defaults",
+        "score": 0.3235314916880852,
+        "auc": 0.9022679454000624
+      },
+      {
+        "seed": 4,
+        "model": "Linear model",
+        "setup": "tuned",
+        "score": 0.32358125460760645,
+        "auc": 0.9022479065281058
+      },
+      {
+        "seed": 4,
+        "model": "Random forest",
+        "setup": "defaults",
+        "score": 0.3482906391247262,
+        "auc": 0.9054608632481158
+      },
+      {
+        "seed": 4,
+        "model": "Random forest",
+        "setup": "tuned",
+        "score": 0.30114675695584814,
+        "auc": 0.9138347508244009
+      },
+      {
+        "seed": 4,
+        "model": "XGBoost",
+        "setup": "defaults",
+        "score": 0.28460174798965454,
+        "auc": 0.9240174345095978
+      },
+      {
+        "seed": 4,
+        "model": "XGBoost",
+        "setup": "tuned",
+        "score": 0.28069204092025757,
+        "auc": 0.9256512935696469
+      },
+      {
+        "seed": 4,
+        "model": "LightGBM",
+        "setup": "defaults",
+        "score": 0.2820505119154197,
+        "auc": 0.9253034924586757
+      },
+      {
+        "seed": 4,
+        "model": "LightGBM",
+        "setup": "tuned",
+        "score": 0.2816157229915704,
+        "auc": 0.925474197159582
+      },
+      {
+        "seed": 4,
+        "model": "CatBoost",
+        "setup": "defaults",
+        "score": 0.2807025743425742,
+        "auc": 0.9260837128482625
+      },
+      {
+        "seed": 4,
+        "model": "CatBoost",
+        "setup": "tuned",
+        "score": 0.281394352702217,
+        "auc": 0.9255504945887273
+      },
+      {
+        "seed": 4,
+        "model": "sklearn HistGB",
+        "setup": "defaults",
+        "score": 0.2821020926154717,
+        "auc": 0.9253985043515736
+      },
+      {
+        "seed": 4,
+        "model": "sklearn HistGB",
+        "setup": "tuned",
+        "score": 0.28149197096101497,
+        "auc": 0.9253864119288411
+      }
+    ]
+  }
+}

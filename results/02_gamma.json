@@ -1,0 +1,45 @@
+{
+  "GL": 15.0,
+  "GR": -15.0,
+  "HL": 3.0,
+  "HR": 3.0,
+  "base": 16.0,
+  "textbook_gain_with_half": 56.25,
+  "library_reported_gain": 112.5,
+  "library_threshold": 85.0,
+  "library_leaves": [
+    -3.75,
+    3.75
+  ],
+  "largest_gamma_that_keeps_split": {
+    "exact": 112.50000384449957,
+    "hist": 112.50000384449957
+  },
+  "xor_gamma_5": {
+    "exact": {
+      "splits_kept": 3,
+      "train_rmse": 0.004974003022410644
+    },
+    "hist": {
+      "splits_kept": 0,
+      "train_rmse": 0.4998437220009083
+    }
+  },
+  "xor_gains": [
+    {
+      "ID": "0-0",
+      "Feature": "f0",
+      "Gain": 0.6995973
+    },
+    {
+      "ID": "0-1",
+      "Feature": "f1",
+      "Gain": 46.81675
+    },
+    {
+      "ID": "0-2",
+      "Feature": "f1",
+      "Gain": 51.43131
+    }
+  ]
+}

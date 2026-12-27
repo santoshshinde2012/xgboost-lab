@@ -1,0 +1,125 @@
+{
+  "features": [
+    {
+      "feature": "age",
+      "weight": 1253.0,
+      "gain": 8.066246032714844,
+      "total_gain": 10107.005859375,
+      "permutation": 0.07817128598690033,
+      "permutation_sd": 0.0030769196033883827
+    },
+    {
+      "feature": "workclass",
+      "weight": 502.0,
+      "gain": 4.344151020050049,
+      "total_gain": 2180.763916015625,
+      "permutation": 0.004295408725738525,
+      "permutation_sd": 0.0007138008003733938
+    },
+    {
+      "feature": "fnlwgt",
+      "weight": 1268.0,
+      "gain": 2.7023253440856934,
+      "total_gain": 3426.548583984375,
+      "permutation": 0.0021483391523361207,
+      "permutation_sd": 0.0008346276786836254
+    },
+    {
+      "feature": "education",
+      "weight": 339.0,
+      "gain": 3.0520780086517334,
+      "total_gain": 1034.6544189453125,
+      "permutation": 0.00031478703022003174,
+      "permutation_sd": 0.0003020727129813204
+    },
+    {
+      "feature": "education_num",
+      "weight": 417.0,
+      "gain": 44.633243560791016,
+      "total_gain": 18612.0625,
+      "permutation": 0.041767808794975284,
+      "permutation_sd": 0.0011983529101196075
+    },
+    {
+      "feature": "marital",
+      "weight": 286.0,
+      "gain": 149.32489013671875,
+      "total_gain": 42706.91796875,
+      "permutation": 0.13828672468662262,
+      "permutation_sd": 0.004747961572466926
+    },
+    {
+      "feature": "occupation",
+      "weight": 723.0,
+      "gain": 7.9254865646362305,
+      "total_gain": 5730.126953125,
+      "permutation": 0.024285650253295897,
+      "permutation_sd": 0.0013972704129888711
+    },
+    {
+      "feature": "relationship",
+      "weight": 353.0,
+      "gain": 5.225989818572998,
+      "total_gain": 1844.7744140625,
+      "permutation": 0.007291236519813537,
+      "permutation_sd": 0.0009996102318362728
+    },
+    {
+      "feature": "race",
+      "weight": 119.0,
+      "gain": 3.302272319793701,
+      "total_gain": 392.97039794921875,
+      "permutation": 0.0009940773248672484,
+      "permutation_sd": 0.0003155375267661295
+    },
+    {
+      "feature": "sex",
+      "weight": 90.0,
+      "gain": 6.268145561218262,
+      "total_gain": 564.1331176757812,
+      "permutation": 0.0035203397274017334,
+      "permutation_sd": 0.00042002579173276787
+    },
+    {
+      "feature": "capital_gain",
+      "weight": 652.0,
+      "gain": 35.1842155456543,
+      "total_gain": 22940.107421875,
+      "permutation": 0.18828308284282685,
+      "permutation_sd": 0.004749460624541071
+    },
+    {
+      "feature": "capital_loss",
+      "weight": 501.0,
+      "gain": 14.721700668334961,
+      "total_gain": 7375.572265625,
+      "permutation": 0.03694367110729217,
+      "permutation_sd": 0.0013485020224954275
+    },
+    {
+      "feature": "hours",
+      "weight": 724.0,
+      "gain": 7.0504865646362305,
+      "total_gain": 5104.55224609375,
+      "permutation": 0.01898733377456665,
+      "permutation_sd": 0.0014767027035231283
+    },
+    {
+      "feature": "country",
+      "weight": 477.0,
+      "gain": 2.2682383060455322,
+      "total_gain": 1081.94970703125,
+      "permutation": 0.0023047417402267457,
+      "permutation_sd": 0.000570744115301553
+    },
+    {
+      "feature": "pure_noise",
+      "weight": 1200.0,
+      "gain": 2.4739761352539062,
+      "total_gain": 2968.771240234375,
+      "permutation": 0.0007894635200500488,
+      "permutation_sd": 0.00033922506778179463
+    }
+  ],
+  "test_log_loss": 0.2754829525947571
+}
