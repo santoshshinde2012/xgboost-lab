@@ -23,9 +23,6 @@ htmlcov/
 # Downloaded datasets
 data/
 
-# Generated charts
-figures/
-
 # Large data and model files
 *.parquet
 *.pt

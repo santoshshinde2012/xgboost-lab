@@ -32,6 +32,70 @@ Measured on an Apple M5 Max (18 cores, 36 GB RAM) using 4 CPU threads, Python 3.
 | Imbalance (`09_imbalance.json`) | Credit-card fraud, 75 frauds in 56,962 future test rows | Average precision: plain 0.7877, weighted 0.7905, `max_delta_step` 0.7976; weighted minus plain 95% CI [-0.0240, 0.0160] |
 | Importance (`10_importance.json`) | A column of pure noise added to Adult | Split count (`weight`) 1,200, second highest of 15 columns; permutation importance 0.0008 |
 
+## Measured Result Snapshots
+
+All charts below were drawn by `python -m poc figures` from the saved measurements in `results/*.json`.
+
+### A decision tree is a set of yes-or-no questions
+
+![Decision tree with one split on floor area and two leaves](figures/decision_tree.png)
+
+*One split on floor area (below 85 m²) sends the six houses to two leaves, which predict 11 and 21.*
+
+### Each tree closes part of the remaining gap
+
+![Boosting rounds on six houses](figures/boosting_rounds.png)
+
+*Starting from the average price, tree 1 and tree 2 each move the predictions closer to the real prices of the six houses.*
+
+### Split gain
+
+![Split gain for each possible cut between six houses](figures/split_gain.png)
+
+*Of the five possible cuts, the cut at 85 m² has the highest gain, 112.5, which matches the gain reported by the XGBoost library in `results/02_gamma.json`.*
+
+### Learning rate and number of trees
+
+![Validation RMSE against number of trees for four learning rates](figures/learning_rate.png)
+
+*Smaller learning rates need more trees: the best validation point is at tree 12 for learning rate 1, and at tree 1,790 for learning rate 0.03 (seed 0).*
+
+### Second-order curvature
+
+![Validation log loss for true and constant curvature](figures/curvature.png)
+
+*On Adult, boosting with the true curvature reaches its lowest validation loss in far fewer trees than boosting with constant curvature; averaged over five seeds, test log loss is 0.2753 with 358.6 trees against 0.2754 with 1,020.4 trees.*
+
+### Training speed by tree method
+
+![Training seconds for exact, approx and hist tree methods](figures/speed.png)
+
+*On 284,807 rows, `hist` trains in a median 0.308 s, against 1.707 s for `approx` and 5.312 s for `exact`.*
+
+### Six model families compared
+
+![Benchmark of six model families on California housing and Adult income](figures/comparison.png)
+
+*Once tuned, the four boosting libraries are nearly level: tuned California RMSE is 0.4448 to 0.4469 for LightGBM, CatBoost, HistGB and XGBoost.*
+
+### Feature importance and a noise column
+
+![Split counts and permutation importance with a pure noise column](figures/importance.png)
+
+*Split counts rank the pure-noise column #3 of 15, while permutation importance gives it only 0.0008.*
+
+### Extrapolation beyond the training range
+
+![XGBoost and linear regression predictions beyond the training range](figures/extrapolation.png)
+
+*Trained on x between 0 and 10, XGBoost goes flat outside that range: at x = 15 it predicts 30.25, while the truth is 45.0.*
+
+### Class imbalance
+
+![Expected fraud count and average precision for three imbalance settings](figures/imbalance.png)
+
+*`scale_pos_weight` raises the expected fraud count to 1,572 against 75 real frauds, while average precision barely changes (0.788 to 0.790).*
+
 ## Architecture and SOLID Design
 
 | Module | Responsibility |
@@ -115,6 +179,7 @@ xgboost-lab/
 │   ├── metrics.py
 │   ├── results.py
 │   └── __main__.py       # python -m poc
+├── figures/              # measured result charts (PNG)
 ├── results/              # measured outputs (JSON)
 ├── tests/
 ├── pyproject.toml
